@@ -1,7 +1,3 @@
-Copy everything below exactly into your GitHub `README.md` file. No extra changes are needed.
-
-Writing
-
 # Learning Management System (LMS) – Database
 
 ## Project Overview
